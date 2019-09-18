@@ -1,1 +1,2 @@
-Welcome to the variate-vue wiki!
+### What is Variate?
+### Is Variate Right For You?
